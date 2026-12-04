@@ -1,11 +1,10 @@
 {
   "alerted_ipos": [
     "monomarkengineering",
-    "encubeethicals",
-    "matangirubber"
+    "encubeethicals"
   ],
   "breakage_warned": false,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "gmp_history": {
     "blspolymers": {
       "gmp_percent": 34.0,
@@ -28,8 +27,8 @@
       "last_seen": "2026-10-27"
     },
     "encubeethicals": {
-      "gmp_percent": 28.31,
-      "last_seen": "2026-12-03"
+      "gmp_percent": 31.05,
+      "last_seen": "2026-12-04"
     },
     "foodlinkfbholdings": {
       "gmp_percent": 0.65,
@@ -48,8 +47,8 @@
       "last_seen": "2026-10-15"
     },
     "integrismedtech": {
-      "gmp_percent": 4.23,
-      "last_seen": "2026-12-03"
+      "gmp_percent": 5.5,
+      "last_seen": "2026-12-04"
     },
     "jioplatforms": {
       "gmp_percent": 22.79,
@@ -69,7 +68,7 @@
     },
     "monomarkengineering": {
       "gmp_percent": 27.69,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "parashealthcare": {
       "gmp_percent": 6.49,
@@ -88,12 +87,16 @@
       "last_seen": "2026-10-29"
     },
     "swarababyproducts": {
-      "gmp_percent": 0.29,
-      "last_seen": "2026-12-03"
+      "gmp_percent": 0.0,
+      "last_seen": "2026-12-04"
+    },
+    "tmctransformers": {
+      "gmp_percent": 5.45,
+      "last_seen": "2026-12-04"
     },
     "tmctransformersindia": {
-      "gmp_percent": 6.23,
-      "last_seen": "2026-12-03"
+      "gmp_percent": 5.45,
+      "last_seen": "2026-12-04"
     },
     "tonboimaging": {
       "gmp_percent": 71.43,
@@ -105,7 +108,7 @@
     },
     "travelstacktech": {
       "gmp_percent": 1.14,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     "zetwerk": {
       "gmp_percent": 7.45,
