@@ -1,10 +1,9 @@
 {
   "alerted_ipos": [
-    "gujaratvictoryforgin",
-    "encubeethicals"
+    "mehtahitech"
   ],
   "breakage_warned": false,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "gmp_history": {
     "blspolymers": {
       "gmp_percent": 34.0,
@@ -43,16 +42,16 @@
       "last_seen": "2026-10-15"
     },
     "gujaratvictoryforgin": {
-      "gmp_percent": 8.55,
-      "last_seen": "2026-12-07"
+      "gmp_percent": 5.26,
+      "last_seen": "2026-12-08"
     },
     "hdfireprotect": {
       "gmp_percent": 33.58,
       "last_seen": "2026-10-15"
     },
     "integrismedtech": {
-      "gmp_percent": 2.11,
-      "last_seen": "2026-12-07"
+      "gmp_percent": 1.48,
+      "last_seen": "2026-12-08"
     },
     "jioplatforms": {
       "gmp_percent": 22.79,
@@ -65,6 +64,14 @@
     "matangirubber": {
       "gmp_percent": 22.09,
       "last_seen": "2026-12-03"
+    },
+    "mehtahitech": {
+      "gmp_percent": 11.88,
+      "last_seen": "2026-12-08"
+    },
+    "milestonegears": {
+      "gmp_percent": 2.25,
+      "last_seen": "2026-12-08"
     },
     "mksonsfinejewels": {
       "gmp_percent": 7.41,
@@ -99,8 +106,8 @@
       "last_seen": "2026-12-04"
     },
     "tmctransformers": {
-      "gmp_percent": 4.52,
-      "last_seen": "2026-12-07"
+      "gmp_percent": 2.18,
+      "last_seen": "2026-12-08"
     },
     "tmctransformersindia": {
       "gmp_percent": 4.98,
@@ -116,7 +123,7 @@
     },
     "travelstacktech": {
       "gmp_percent": 0.0,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "yogirajpowertech": {
       "gmp_percent": 9.88,
