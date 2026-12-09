@@ -3,7 +3,7 @@
     "mehtahitech"
   ],
   "breakage_warned": false,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "gmp_history": {
     "blspolymers": {
       "gmp_percent": 34.0,
@@ -42,12 +42,16 @@
       "last_seen": "2026-10-15"
     },
     "gujaratvictoryforgin": {
-      "gmp_percent": 4.61,
-      "last_seen": "2026-12-08"
+      "gmp_percent": 3.29,
+      "last_seen": "2026-12-09"
     },
     "hdfireprotect": {
       "gmp_percent": 33.58,
       "last_seen": "2026-10-15"
+    },
+    "incredholdings": {
+      "gmp_percent": 1.54,
+      "last_seen": "2026-12-09"
     },
     "integrismedtech": {
       "gmp_percent": 1.27,
@@ -66,12 +70,12 @@
       "last_seen": "2026-12-03"
     },
     "mehtahitech": {
-      "gmp_percent": 11.88,
-      "last_seen": "2026-12-08"
+      "gmp_percent": 10.21,
+      "last_seen": "2026-12-09"
     },
     "milestonegears": {
       "gmp_percent": 2.25,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     "mksonsfinejewels": {
       "gmp_percent": 7.41,
@@ -124,6 +128,10 @@
     "travelstacktech": {
       "gmp_percent": 0.0,
       "last_seen": "2026-12-08"
+    },
+    "veritasfinance": {
+      "gmp_percent": 1.42,
+      "last_seen": "2026-12-09"
     },
     "yogirajpowertech": {
       "gmp_percent": 9.88,
