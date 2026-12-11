@@ -4,11 +4,11 @@
     "atombergtechnologies"
   ],
   "breakage_warned": false,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "gmp_history": {
     "atombergtechnologies": {
-      "gmp_percent": 31.5,
-      "last_seen": "2026-12-11"
+      "gmp_percent": 35.83,
+      "last_seen": "2026-12-12"
     },
     "blspolymers": {
       "gmp_percent": 34.0,
@@ -55,8 +55,8 @@
       "last_seen": "2026-10-15"
     },
     "incredholdings": {
-      "gmp_percent": 0.86,
-      "last_seen": "2026-12-11"
+      "gmp_percent": 1.54,
+      "last_seen": "2026-12-12"
     },
     "integrismedtech": {
       "gmp_percent": 1.27,
@@ -67,8 +67,8 @@
       "last_seen": "2026-10-21"
     },
     "lalbabaengineering": {
-      "gmp_percent": 19.67,
-      "last_seen": "2026-12-11"
+      "gmp_percent": 19.19,
+      "last_seen": "2026-12-12"
     },
     "mahanadicoalfields": {
       "gmp_percent": 0.74,
@@ -94,9 +94,13 @@
       "gmp_percent": 27.69,
       "last_seen": "2026-12-04"
     },
+    "oravelstaysoyo": {
+      "gmp_percent": 3.85,
+      "last_seen": "2026-12-12"
+    },
     "oyo": {
-      "gmp_percent": 4.62,
-      "last_seen": "2026-12-11"
+      "gmp_percent": 3.46,
+      "last_seen": "2026-12-12"
     },
     "parashealthcare": {
       "gmp_percent": 6.49,
@@ -120,7 +124,7 @@
     },
     "socialworthtechnolog": {
       "gmp_percent": 1.12,
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-12"
     },
     "swarababyproducts": {
       "gmp_percent": 0.0,
@@ -147,8 +151,8 @@
       "last_seen": "2026-12-08"
     },
     "veritasfinance": {
-      "gmp_percent": 0.85,
-      "last_seen": "2026-12-11"
+      "gmp_percent": 0.57,
+      "last_seen": "2026-12-12"
     },
     "yogirajpowertech": {
       "gmp_percent": 9.88,
