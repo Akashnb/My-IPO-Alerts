@@ -1,10 +1,15 @@
 {
   "alerted_ipos": [
-    "mehtahitech"
+    "lalbabaengineering",
+    "atombergtechnologies"
   ],
   "breakage_warned": false,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "gmp_history": {
+    "atombergtechnologies": {
+      "gmp_percent": 31.5,
+      "last_seen": "2026-12-11"
+    },
     "blspolymers": {
       "gmp_percent": 34.0,
       "last_seen": "2026-10-29"
@@ -50,8 +55,8 @@
       "last_seen": "2026-10-15"
     },
     "incredholdings": {
-      "gmp_percent": 1.54,
-      "last_seen": "2026-12-09"
+      "gmp_percent": 0.86,
+      "last_seen": "2026-12-11"
     },
     "integrismedtech": {
       "gmp_percent": 1.27,
@@ -60,6 +65,10 @@
     "jioplatforms": {
       "gmp_percent": 22.79,
       "last_seen": "2026-10-21"
+    },
+    "lalbabaengineering": {
+      "gmp_percent": 19.67,
+      "last_seen": "2026-12-11"
     },
     "mahanadicoalfields": {
       "gmp_percent": 0.74,
@@ -85,6 +94,10 @@
       "gmp_percent": 27.69,
       "last_seen": "2026-12-04"
     },
+    "oyo": {
+      "gmp_percent": 4.62,
+      "last_seen": "2026-12-11"
+    },
     "parashealthcare": {
       "gmp_percent": 6.49,
       "last_seen": "2026-10-21"
@@ -104,6 +117,10 @@
     "shreyasfabtech": {
       "gmp_percent": 4.29,
       "last_seen": "2026-12-07"
+    },
+    "socialworthtechnolog": {
+      "gmp_percent": 1.12,
+      "last_seen": "2026-12-11"
     },
     "swarababyproducts": {
       "gmp_percent": 0.0,
@@ -131,7 +148,7 @@
     },
     "veritasfinance": {
       "gmp_percent": 0.85,
-      "last_seen": "2026-12-09"
+      "last_seen": "2026-12-11"
     },
     "yogirajpowertech": {
       "gmp_percent": 9.88,
