@@ -1,18 +1,19 @@
 {
   "alerted_ipos": [
-    "lalbabaengineering",
+    "carlsbergindia",
+    "sillvertonindustries",
     "atombergtechnologies"
   ],
   "breakage_warned": false,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "gmp_history": {
     "applcontainers": {
-      "gmp_percent": 2.2,
-      "last_seen": "2026-12-14"
+      "gmp_percent": 2.93,
+      "last_seen": "2026-12-15"
     },
     "atombergtechnologies": {
-      "gmp_percent": 44.88,
-      "last_seen": "2026-12-14"
+      "gmp_percent": 40.94,
+      "last_seen": "2026-12-15"
     },
     "blspolymers": {
       "gmp_percent": 34.0,
@@ -25,6 +26,10 @@
     "bonfigliolitransmiss": {
       "gmp_percent": 23.04,
       "last_seen": "2026-10-16"
+    },
+    "carlsbergindia": {
+      "gmp_percent": 23.29,
+      "last_seen": "2026-12-15"
     },
     "cloudinteriors": {
       "gmp_percent": 0.0,
@@ -46,17 +51,13 @@
       "gmp_percent": 0.65,
       "last_seen": "2026-12-02"
     },
-    "fusioncx": {
-      "gmp_percent": 11.76,
-      "last_seen": "2026-10-15"
-    },
     "gujaratvictoryforgin": {
       "gmp_percent": 3.29,
       "last_seen": "2026-12-09"
     },
-    "hdfireprotect": {
-      "gmp_percent": 33.58,
-      "last_seen": "2026-10-15"
+    "hotelpolotowers": {
+      "gmp_percent": 0.0,
+      "last_seen": "2026-12-15"
     },
     "incredholdings": {
       "gmp_percent": 1.54,
@@ -99,8 +100,8 @@
       "last_seen": "2026-12-04"
     },
     "oravelstaysoyo": {
-      "gmp_percent": 3.85,
-      "last_seen": "2026-12-14"
+      "gmp_percent": 1.92,
+      "last_seen": "2026-12-15"
     },
     "oyo": {
       "gmp_percent": 1.92,
@@ -109,10 +110,6 @@
     "parashealthcare": {
       "gmp_percent": 6.49,
       "last_seen": "2026-10-21"
-    },
-    "sahajanandmedical": {
-      "gmp_percent": 12.21,
-      "last_seen": "2026-10-15"
     },
     "sahajanandmedicaltec": {
       "gmp_percent": 10.17,
@@ -127,16 +124,16 @@
       "last_seen": "2026-12-07"
     },
     "sillvertonindustries": {
-      "gmp_percent": 9.72,
-      "last_seen": "2026-12-14"
+      "gmp_percent": 12.5,
+      "last_seen": "2026-12-15"
     },
     "socialworthtechnolog": {
       "gmp_percent": 2.79,
       "last_seen": "2026-12-14"
     },
     "svatantramicrofin": {
-      "gmp_percent": 8.18,
-      "last_seen": "2026-12-14"
+      "gmp_percent": 4.55,
+      "last_seen": "2026-12-15"
     },
     "swarababyproducts": {
       "gmp_percent": 0.0,
@@ -150,10 +147,6 @@
       "gmp_percent": 4.98,
       "last_seen": "2026-12-07"
     },
-    "tonboimaging": {
-      "gmp_percent": 71.43,
-      "last_seen": "2026-10-15"
-    },
     "tonboimagingindia": {
       "gmp_percent": 71.43,
       "last_seen": "2026-10-16"
@@ -161,6 +154,10 @@
     "travelstacktech": {
       "gmp_percent": 0.0,
       "last_seen": "2026-12-08"
+    },
+    "ujinpharma": {
+      "gmp_percent": 3.27,
+      "last_seen": "2026-12-15"
     },
     "veritasfinance": {
       "gmp_percent": 0.57,
