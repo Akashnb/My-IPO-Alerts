@@ -1,13 +1,13 @@
 {
   "alerted_ipos": [
-    "sillvertonindustries"
+    "carlsbergindia"
   ],
   "breakage_warned": false,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "gmp_history": {
     "applcontainers": {
-      "gmp_percent": 2.93,
-      "last_seen": "2026-12-15"
+      "gmp_percent": 3.17,
+      "last_seen": "2026-12-17"
     },
     "atombergtechnologies": {
       "gmp_percent": 40.94,
@@ -22,8 +22,8 @@
       "last_seen": "2026-11-02"
     },
     "carlsbergindia": {
-      "gmp_percent": 23.29,
-      "last_seen": "2026-12-15"
+      "gmp_percent": 21.18,
+      "last_seen": "2026-12-17"
     },
     "cloudinteriors": {
       "gmp_percent": 0.0,
@@ -51,7 +51,7 @@
     },
     "hotelpolotowers": {
       "gmp_percent": 0.0,
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-17"
     },
     "incredholdings": {
       "gmp_percent": 1.54,
@@ -114,16 +114,16 @@
       "last_seen": "2026-12-07"
     },
     "sillvertonindustries": {
-      "gmp_percent": 13.89,
-      "last_seen": "2026-12-16"
+      "gmp_percent": 8.33,
+      "last_seen": "2026-12-17"
     },
     "socialworthtechnolog": {
       "gmp_percent": 2.79,
       "last_seen": "2026-12-14"
     },
     "svatantramicrofin": {
-      "gmp_percent": 1.82,
-      "last_seen": "2026-12-16"
+      "gmp_percent": 0.91,
+      "last_seen": "2026-12-17"
     },
     "swarababyproducts": {
       "gmp_percent": 0.0,
@@ -143,7 +143,7 @@
     },
     "ujinpharma": {
       "gmp_percent": 3.27,
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-17"
     },
     "veritasfinance": {
       "gmp_percent": 0.57,
