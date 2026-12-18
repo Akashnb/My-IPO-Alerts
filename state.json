@@ -1,9 +1,7 @@
 {
-  "alerted_ipos": [
-    "carlsbergindia"
-  ],
+  "alerted_ipos": [],
   "breakage_warned": false,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "gmp_history": {
     "applcontainers": {
       "gmp_percent": 3.17,
