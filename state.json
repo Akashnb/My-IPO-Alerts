@@ -1,7 +1,7 @@
 {
   "alerted_ipos": [],
   "breakage_warned": false,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "gmp_history": {
     "applcontainers": {
       "gmp_percent": 3.17,
@@ -59,10 +59,6 @@
       "gmp_percent": 1.27,
       "last_seen": "2026-12-08"
     },
-    "jioplatforms": {
-      "gmp_percent": 22.79,
-      "last_seen": "2026-10-21"
-    },
     "lalbabaengineering": {
       "gmp_percent": 19.43,
       "last_seen": "2026-12-14"
@@ -98,10 +94,6 @@
     "oyo": {
       "gmp_percent": 1.92,
       "last_seen": "2026-12-14"
-    },
-    "parashealthcare": {
-      "gmp_percent": 6.49,
-      "last_seen": "2026-10-21"
     },
     "sfcenvironmentaltech": {
       "gmp_percent": 3.64,
