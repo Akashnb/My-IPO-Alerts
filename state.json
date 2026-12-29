@@ -1,7 +1,7 @@
 {
   "alerted_ipos": [],
   "breakage_warned": false,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "gmp_history": {
     "applcontainers": {
       "gmp_percent": 3.17,
@@ -10,10 +10,6 @@
     "atombergtechnologies": {
       "gmp_percent": 40.94,
       "last_seen": "2026-12-15"
-    },
-    "blspolymers": {
-      "gmp_percent": 34.0,
-      "last_seen": "2026-10-29"
     },
     "bombaycoatedandspeci": {
       "gmp_percent": 10.98,
@@ -90,10 +86,6 @@
     "oyo": {
       "gmp_percent": 1.92,
       "last_seen": "2026-12-14"
-    },
-    "sfcenvironmentaltech": {
-      "gmp_percent": 3.64,
-      "last_seen": "2026-10-29"
     },
     "shreyasfabtech": {
       "gmp_percent": 4.29,
